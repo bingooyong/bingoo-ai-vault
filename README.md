@@ -2,13 +2,13 @@
 
 个人 AI 工程、Agent 实战与密码学情报知识库，采用 Obsidian Markdown 格式组织，兼顾人工查阅与 AI Agent 检索复用。
 
-> 当前收录 **71 篇**笔记（AI 工程与行业笔记 50 篇 + AI 工程日报 4 篇 + 密码学日报/周报 17 篇） · 最近整理日期：2026-12-23
+> 当前收录 **72 篇**笔记（AI 工程与行业笔记 51 篇 + AI 工程日报 4 篇 + 密码学日报/周报 17 篇） · 最近整理日期：2026-12-23
 
 ## 目录结构
 
 | 目录 | 收录范围 | 当前篇数 |
 | --- | --- | ---: |
-| [Agent工作流与Skill/](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill) | Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践 | 20 |
+| [Agent工作流与Skill/](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill) | Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践 | 21 |
 | [AI工具与开源项目/](./AI%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE) | 开源工具、Coding Agent 环境、CLI、终端、增强插件与仓库图谱 | 13 |
 | [模型与产品平台/](./%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BA%A7%E5%93%81%E5%B9%B3%E5%8F%B0) | 模型实测、平台版本更新、额度与订阅策略、工具分工 | 10 |
 | [安全与行业观察/](./%E5%AE%89%E5%85%A8%E4%B8%8E%E8%A1%8C%E4%B8%9A%E8%A7%82%E5%AF%9F) | 安全护栏与审计、账号风控、后量子迁移、自动化避坑与行业观点 | 7 |
@@ -25,8 +25,9 @@
 ## 分类索引
 
 <details open>
-<summary><strong>Agent工作流与Skill/</strong>（20 篇）— Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践</summary>
+<summary><strong>Agent工作流与Skill/</strong>（21 篇）— Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践</summary>
 
+- [提示词带点妄想 - 土豆姐 poteto 的 7 类可复制提示词（2026-12-23）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%B8%A6%E7%82%B9%E5%A6%84%E6%83%B3%20-%20%E5%9C%9F%E8%B1%86%E5%A7%90%20poteto%20%E7%9A%84%207%20%E7%B1%BB%E5%8F%AF%E5%A4%8D%E5%88%B6%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%882026-12-23%EF%BC%89.md)
 - [用好 AI 智能体的 40 个技巧 - Lauren Tan 与 Thariq 给 xQc 的直播经验（2026-12-22）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E7%94%A8%E5%A5%BD%20AI%20%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%2040%20%E4%B8%AA%E6%8A%80%E5%B7%A7%20-%20Lauren%20Tan%20%E4%B8%8E%20Thariq%20%E7%BB%99%20xQc%20%E7%9A%84%E7%9B%B4%E6%92%AD%E7%BB%8F%E9%AA%8C%EF%BC%882026-12-22%EF%BC%89.md)
 - [先封存 Done 标准再让 Agent 动手 - mthines agent-skills 的 Intent-Prove-Review 流水线（2026-12-13）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E5%85%88%E5%B0%81%E5%AD%98%20Done%20%E6%A0%87%E5%87%86%E5%86%8D%E8%AE%A9%20Agent%20%E5%8A%A8%E6%89%8B%20-%20mthines%20agent-skills%20%E7%9A%84%20Intent-Prove-Review%20%E6%B5%81%E6%B0%B4%E7%BA%BF%EF%BC%882026-12-13%EF%BC%89.md)
 - [Obsidian 给 Agent 用别先装 MCP - 560 篇笔记实测 plain file 最省、Router Skill 指向 SOP（2026-12-13）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/Obsidian%20%E7%BB%99%20Agent%20%E7%94%A8%E5%88%AB%E5%85%88%E8%A3%85%20MCP%20-%20560%20%E7%AF%87%E7%AC%94%E8%AE%B0%E5%AE%9E%E6%B5%8B%20plain%20file%20%E6%9C%80%E7%9C%81%E3%80%81Router%20Skill%20%E6%8C%87%E5%90%91%20SOP%EF%BC%882026-12-13%EF%BC%89.md)
