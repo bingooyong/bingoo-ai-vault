@@ -2,13 +2,13 @@
 
 个人 AI 工程、Agent 实战与密码学情报知识库，采用 Obsidian Markdown 格式组织，兼顾人工查阅与 AI Agent 检索复用。
 
-> 当前收录 **106 篇**笔记（AI 工程与行业笔记 72 篇 + AI 工程日报 10 篇 + 密码学日报/周报 24 篇） · 最近整理日期：2026-12-29
+> 当前收录 **108 篇**笔记（AI 工程与行业笔记 74 篇 + AI 工程日报 10 篇 + 密码学日报/周报 24 篇） · 最近整理日期：2026-12-29
 
 ## 目录结构
 
 | 目录 | 收录范围 | 当前篇数 |
 | --- | --- | ---: |
-| [Agent工作流与Skill/](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill) | Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践 | 36 |
+| [Agent工作流与Skill/](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill) | Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践 | 38 |
 | [AI工具与开源项目/](./AI%E5%B7%A5%E5%85%B7%E4%B8%8E%E5%BC%80%E6%BA%90%E9%A1%B9%E7%9B%AE) | 开源工具、Coding Agent 环境、CLI、终端、增强插件与仓库图谱 | 16 |
 | [模型与产品平台/](./%E6%A8%A1%E5%9E%8B%E4%B8%8E%E4%BA%A7%E5%93%81%E5%B9%B3%E5%8F%B0) | 模型实测、平台版本更新、额度与订阅策略、工具分工 | 10 |
 | [安全与行业观察/](./%E5%AE%89%E5%85%A8%E4%B8%8E%E8%A1%8C%E4%B8%9A%E8%A7%82%E5%AF%9F) | 安全护栏与审计、账号风控、后量子迁移、自动化避坑与行业观点 | 10 |
@@ -25,8 +25,10 @@
 ## 分类索引
 
 <details open>
-<summary><strong>Agent工作流与Skill/</strong>（22 篇）— Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践</summary>
+<summary><strong>Agent工作流与Skill/</strong>（24 篇）— Agent Skills、多 Agent 协同、工作流编排、验证门、上下文工程与知识工厂实践</summary>
 
+- [AI 软件工厂 - 土豆姐 poteto 的内外循环、代码约束与独立验证（2026-12-27）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/AI%20%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%8E%82%20-%20%E5%9C%9F%E8%B1%86%E5%A7%90%20poteto%20%E7%9A%84%E5%86%85%E5%A4%96%E5%BE%AA%E7%8E%AF%E3%80%81%E4%BB%A3%E7%A0%81%E7%BA%A6%E6%9D%9F%E4%B8%8E%E7%8B%AC%E7%AB%8B%E9%AA%8C%E8%AF%81%EF%BC%882026-12-27%EF%BC%89.md)
+- [企业级 Agent - 持久 AI 同事的五共性、MCP 网关治理与配套做法（2026-12-26）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E4%BC%81%E4%B8%9A%E7%BA%A7%20Agent%20-%20%E6%8C%81%E4%B9%85%20AI%20%E5%90%8C%E4%BA%8B%E7%9A%84%E4%BA%94%E5%85%B1%E6%80%A7%E3%80%81MCP%20%E7%BD%91%E5%85%B3%E6%B2%BB%E7%90%86%E4%B8%8E%E9%85%8D%E5%A5%97%E5%81%9A%E6%B3%95%EF%BC%882026-12-26%EF%BC%89.md)
 - [把更大的活交给 Claude Code - Addy Osmani 的 12 条自验证与放手做法（2026-12-26）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E6%8A%8A%E6%9B%B4%E5%A4%A7%E7%9A%84%E6%B4%BB%E4%BA%A4%E7%BB%99%20Claude%20Code%20-%20Addy%20Osmani%20%E7%9A%84%2012%20%E6%9D%A1%E8%87%AA%E9%AA%8C%E8%AF%81%E4%B8%8E%E6%94%BE%E6%89%8B%E5%81%9A%E6%B3%95%EF%BC%882026-12-26%EF%BC%89.md)
 - [提示词带点妄想 - 土豆姐 poteto 的 7 类可复制提示词（2026-12-23）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%B8%A6%E7%82%B9%E5%A6%84%E6%83%B3%20-%20%E5%9C%9F%E8%B1%86%E5%A7%90%20poteto%20%E7%9A%84%207%20%E7%B1%BB%E5%8F%AF%E5%A4%8D%E5%88%B6%E6%8F%90%E7%A4%BA%E8%AF%8D%EF%BC%882026-12-23%EF%BC%89.md)
 - [用好 AI 智能体的 40 个技巧 - Lauren Tan 与 Thariq 给 xQc 的直播经验（2026-12-22）](./Agent%E5%B7%A5%E4%BD%9C%E6%B5%81%E4%B8%8ESkill/%E7%94%A8%E5%A5%BD%20AI%20%E6%99%BA%E8%83%BD%E4%BD%93%E7%9A%84%2040%20%E4%B8%AA%E6%8A%80%E5%B7%A7%20-%20Lauren%20Tan%20%E4%B8%8E%20Thariq%20%E7%BB%99%20xQc%20%E7%9A%84%E7%9B%B4%E6%92%AD%E7%BB%8F%E9%AA%8C%EF%BC%882026-12-22%EF%BC%89.md)
